@@ -1,0 +1,14 @@
+{
+  "name": "dnr-siri-mane-coffee-server",
+  "version": "1.0.0",
+  "description": "Express API + static server for D N R SIRI MANE COFFEE",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build:client": "cd client && npm install && npm run build",
+    "dev:client": "cd client && npm install && npm run dev"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
